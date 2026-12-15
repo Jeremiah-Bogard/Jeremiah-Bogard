@@ -12,29 +12,29 @@ Aspiring network engineer focused on enterprise infrastructure, security, and au
 
 ## 🧍🏼‍♂️ Who Am I
 
-I am Jeremiah Bogard, an aspiring **Network Engineer**. I am currently pursuing a B.S. in Information Technology at Western Governors University and hold certifications in CompTIA A+, ITIL v4 Foundation, and CourseCareers IT Professional.
+I am Jeremiah Bogard an aspiring Network Engineer. I am currently pursuing a B.S. in Information Technology at Western Governors University and hold certifications in AWS Cloud Practitioner, CompTIA A+, and ITIL v4 Foundation.
 
-With hands-on experience as a Field Technician at Comcast, I have developed practical expertise in network infrastructure, fiber optics, coaxial systems, and customer-focused troubleshooting. My technical interests span Active Directory, Azure Virtual Machines, Wireshark, firewalls, ACLs, and network security.
+With hands-on experience as a Field Technician at Comcast, I have developed practical expertise in network infrastructure, fiber optics, coaxial systems, and customer-focused troubleshooting.
 
-Driven by a passion for building **efficient and secure networks**, I am eager to bring my growing skill set to a dynamic team and pursue a long-term career in Network Engineering.
+My technical interests span Active Directory, Azure Virtual Machines, Wireshark, firewalls, ACLs, and network security. Driven by a passion for building efficient and secure networks, I am eager to bring my growing skill set to a dynamic team and pursue a long-term career in Network Engineering.
 
 ---
 
 ## 👨🏼‍💻 Projects
 
-### 01 — [Implementing Active Directory](https://github.com/Jeremiah-Bogard/active-directory-prereqs)
+### 01 — [Jellyfin media server with Twingate](https://github.com/Jeremiah-Bogard/Homelab/tree/main/jellyfin)
+
+A home media server family can reach from anywhere without opening a single port.
+
+**Tags:** Jellyfin, Ubuntu, Twingate
+
+---
+
+### 02 — [Implementing Active Directory](https://github.com/Jeremiah-Bogard/active-directory-prereqs)
 
 Set up a virtual Domain Controller with Windows Active Directory.
 
 **Tags:** Windows AD, Active Directory
-
----
-
-### 02 — [Observing Network Traffic - Wireshark](https://github.com/Jeremiah-Bogard/observe-traffic-wireshark)
-
-Learn how to use Wireshark to observe traffic on the network.
-
-**Tags:** Wireshark
 
 ---
 
@@ -73,7 +73,6 @@ Collaboration, Adaptability, Detail-Oriented, Accountability, Reliability
 | AWS Cloud Practitioner | AWS Training & Certification | October 2026 | Active      |
 | CompTIA A+             | CompTIA                      | March 2026   | Active      |
 | ITIL v4 Foundations    | PeopleCert                   | January 2025 | Active      |
-| CompTIA ITF+           | CompTIA                      | May 2024     | Active      |
 | Cisco CCNA             | Cisco Systems                | —            | In Progress |
 
 ---

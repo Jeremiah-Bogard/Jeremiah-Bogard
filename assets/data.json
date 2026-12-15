@@ -1,0 +1,219 @@
+{
+  "name": "Jeremiah Bogard",
+  "headline": "Field Technician | Aspiring Network Engineer",
+  "openTo": "Open to entry-level network, NOC and infrastructure roles.",
+  "email": "jbtechtv.mail@gmail.com",
+  "links": { 
+    "linkedin": "https://linkedin.com/in/jeremiah-bogard",
+    "github": "https://github.com/Jeremiah-Bogard" 
+  },
+  "summary": "I am Jeremiah Bogard an aspiring Network Engineer. I am currently pursuing a B.S. in Information Technology at Western Governors University and hold certifications in AWS Cloud Practitioner, CompTIA A+, and ITIL v4 Foundation. With hands-on experience as a Field Technician at Comcast, I have developed practical expertise in network infrastructure, fiber optics, coaxial systems, and customer-focused troubleshooting. My technical interests span Active Directory, Azure Virtual Machines, Wireshark, firewalls, ACLs, and network security. Driven by a passion for building efficient and secure networks, I am eager to bring my growing skill set to a dynamic team and pursue a long-term career in Network Engineering.",
+  "jobs": [
+    { 
+      "role": "Residential Field Technician",
+      "org": "Comcast Cable Telecommunications",
+      "when": "October 2023 to present",
+      "points": [
+        "Diagnose internet, TV, and voice problems at customer homes",
+        "Install and set up internet, TV, and voice service",
+        "Signal testing, hardware setup and fault isolation across coax and fiber",
+        "Explain technical problems to non-technical customers"
+      ]
+    },
+    {
+      "role": "Shift Leader",
+      "org": "Pizza Hut",
+      "when": "April 2021 to October 2023",
+      "points": [
+        "Provided service to guests by addressing their needs and resolving complaints",
+        "Managed weekly inventory and truck orders"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Jellyfin media server with Twingate",
+      "summary": "A home media server family can reach from anywhere without opening a single port.",
+      "tech": ["Jellyfin", "Ubuntu", "Twingate"],
+      "date": "2026-11-10",
+      "readme": "https://github.com/Jeremiah-Bogard/Homelab/tree/main/jellyfin"
+    },
+    {
+      "title": "Implemented Active Directory on Azure VMs",
+      "summary": "A working domain environment built on Azure virtual machines.",
+      "tech": ["Azure VMs", "Active Directory"],
+      "date": "2023-05-13",
+      "readme": "https://github.com/jeremiah-bogard/active-directory-prereqs"
+    },
+    {
+      "title": "osTicket help desk on Azure",
+      "summary": "A self-hosted ticketing system built on Azure virtual machines.",
+      "tech": ["Azure VMs", "osTicket"],
+      "date": "2023-05-13",
+      "readme": "https://github.com/jeremiah-bogard/osTicket-prereqs"
+    }
+  ],
+  "skills": {
+    "Networking": ["Coax and fiber", "Signal testing", "Troubleshooting", "Diagnostics", "Wireshark"],
+    "Systems and cloud": ["Azure VMs", "Active Directory", "Ubuntu", "Docker", "Twingate", "ITIL 4"],
+    "Support": ["Ticketing (osTicket)", "Hardware setup", "Communication", "Customer service", "Time management", "Collaboration", "Detail-Oriented"]
+  },
+  "certs": [
+    {
+      "name": "AWS Cloud Practitioner",
+      "issuer": "AWS",
+      "badge": "aws-cloud-practitioner.png",
+      "verify": "https://www.credly.com/badges/2a95bd0e-60b0-430b-a6a6-788dd5460bfc/public_url",
+      "status": "earned"
+    },
+    {
+      "name": "CompTIA A+",
+      "issuer": "CompTIA",
+      "badge": "comptia-a-certification.png",
+      "verify": "https://www.credly.com/badges/01645aa3-a78e-4b2c-9266-8cebfbeeda65/public_url",
+      "status": "earned"
+    },
+    {
+      "name": "ITIL v4 Foundation",
+      "issuer": "PeopleCert",
+      "badge": "itil-4-foundations.png",
+      "verify": "",
+      "status": "earned"
+    }
+  ],
+  "education": [
+    { 
+      "school": "Western Governors University",
+      "degree": "B.S. Information Technology",
+      "when": "July 2024 to present"
+    }
+  ],
+  "homelab": {
+    "overview": "I run a Jellyfin media server for family and friends on an old Ubuntu PC. Remote access goes through Twingate, so nothing is exposed to the internet through port forwarding. I'm building a fully local Frigate camera system on a Raspberry Pi 5, and installing a Ubiquiti UCG-Fiber router.",
+    "intro": "My homelab is where I practice what I love to do: remote access, services people actually depend on, and documenting all of it. Select any device to see what it does.",
+    "nodes": [
+      {
+        "id": "user",
+        "label": "Remote user",
+        "sub": "Twingate client",
+        "x": 110,
+        "y": 70,
+        "status": "external",
+        "detail": "Family and friends connect with the Twingate client, then open Jellyfin. No ports are forwarded on my network."
+      },
+      {
+        "id": "twingate",
+        "label": "Twingate",
+        "sub": "zero-trust access",
+        "x": 380,
+        "y": 70,
+        "status": "external",
+        "detail": "Users access to the connector. Each user gets their own account and access policy."
+      },
+      {
+        "id": "internet",
+        "label": "Internet",
+        "sub": "ISP",
+        "x": 760,
+        "y": 70,
+        "status": "external",
+        "detail": ""
+      },
+      {
+        "id": "modem",
+        "label": "Modem",
+        "sub": "ISP handoff",
+        "x": 760,
+        "y": 190,
+        "status": "running",
+        "detail": ""
+      },
+      {
+        "id": "router",
+        "label": "Edge router",
+        "sub": "Ubiquiti UCG-Fiber",
+        "x": 760,
+        "y": 310,
+        "status": "planned",
+        "detail": "Planned: Ubiquiti UCG-Fiber router"
+      },
+      {
+        "id": "switch",
+        "label": "PoE switch",
+        "sub": "Connects NVR and Cameras",
+        "x": 760,
+        "y": 430,
+        "status": "running",
+        "detail": "Connects the Frigate NVR and will power the PoE cameras."
+      },
+      {
+        "id": "oldpc",
+        "label": "Old PC (Ubuntu)",
+        "sub": "Jellyfin + Twingate (Docker)",
+        "x": 380,
+        "y": 430,
+        "w": 250,
+        "status": "running",
+        "detail": "Runs the JBTech Studios Jellyfin server and the Twingate connector in Docker.",
+        "readme": "https://github.com/Jeremiah-Bogard/Homelab/tree/main/jellyfin"
+      },
+      {
+        "id": "pi",
+        "label": "Raspberry Pi 5",
+        "sub": "Frigate NVR + cameras",
+        "x": 560,
+        "y": 310,
+        "status": "in-progress",
+        "detail": "A fully local camera system: Frigate on a Raspberry Pi 5 with Reolink PoE cameras, motion-only recording and no third-party cloud."
+      }
+    ],
+    "links": [
+      {
+        "from": "user",
+        "to": "twingate",
+        "kind": "remote"
+      },
+      {
+        "from": "twingate",
+        "to": "oldpc",
+        "kind": "remote"
+      },
+      {
+        "from": "internet",
+        "to": "modem",
+        "kind": "local"
+      },
+      {
+        "from": "modem",
+        "to": "router",
+        "kind": "planned"
+      },
+      {
+        "from": "router",
+        "to": "switch",
+        "kind": "planned"
+      },
+      {
+        "from": "switch",
+        "to": "oldpc",
+        "kind": "local"
+      },
+      {
+        "from": "switch",
+        "to": "pi",
+        "kind": "planned"
+      }
+    ],
+    "principles": [
+      "Zero-trust access instead of open ports",
+      "Document everything so it can be rebuilt",
+      "Keep data local where possible"
+    ],
+    "next": [
+      "Edge router for full control of my network",
+      "Hardlined Access Points for better Wi-Fi coverage",
+      "Local DNS server on a NAS"
+    ],
+    "repo": "https://github.com/Jeremiah-Bogard/Homelab"
+  }
+}
